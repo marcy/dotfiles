@@ -150,7 +150,7 @@
   :added "2020-08-28"
   :url "https://github.com/kyanagi/scratch-ext-el"
   :ensure t
-  :setq ((scratch-ext-log-directory   . "~/Dropbox/junk/")
+  :setq ((scratch-ext-log-directory   . "~/junk/")
          (scratch-ext-log-name-format . "%Y/%m-%d-%H%M%S.scratch.txt"))
   :require t)
 
@@ -350,7 +350,7 @@
   :url "http://www.emacswiki.org/cgi-bin/wiki/download/open-junk-file.el"
   :bind (("C-x j" . open-junk-file))
   :ensure t
-  :setq ((open-junk-file-directory . "~/Dropbox/junk/%Y/%m-%d-%H%M%S.")))
+  :setq ((open-junk-file-directory . "~/junk/%Y/%m-%d-%H%M%S.")))
 
 (leaf ag
   :doc "ag ('the silver searcher') のフロントエンド"
@@ -395,6 +395,18 @@
     :doc "dired でファイル毎にアイコン表示"
     :ensure t
     :hook (dired-mode-hook . nerd-icons-dired-mode)))
+
+;; ------------------------------------------------------------
+;; languages
+;; ------------------------------------------------------------
+(leaf haml-mode
+  :doc "Major mode for editing Haml files"
+  :req "emacs-24.1" "cl-lib-0.5"
+  :tag "html" "languages" "markup" "emacs>=24.1"
+  :url "https://github.com/nex3/haml-mode"
+  :added "2026-07-13"
+  :emacs>= 24.1
+  :ensure t)
 
 ;; ------------------------------------------------------------
 ;; Provide

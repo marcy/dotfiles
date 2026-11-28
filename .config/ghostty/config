@@ -12,3 +12,5 @@ macos-titlebar-style = transparent
 macos-window-shadow = true
 
 mouse-hide-while-typing = true
+
+scrollback-limit = 1073741824

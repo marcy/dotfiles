@@ -38,6 +38,7 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}' # 補完時に大文字小�
 
 export PYENV_ROOT="$HOME/.pyenv"
 export PATH="/opt/homebrew/bin:/opt/homebrew/sbin:$PYENV_ROOT/bin:$HOME/.local/bin:$HOME/.cabal/bin:$HOME/bin:/opt/homebrew/opt/openjdk/bin:/opt/homebrew/share/google-cloud-sdk/bin:/opt/homebrew/opt/mysql-client@8.4/bin:/usr/local/bin:/bin:/sbin:/usr/sbin:/usr/bin:$PATH"
+export PATH="/opt/homebrew/opt/curl/bin:$PATH"
 if command -v aqua 1>/dev/null 2>&1; then
     export PATH="$(aqua root-dir)/bin:$PATH"
 fi
@@ -50,7 +51,7 @@ export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@3)"
 export CPPFLAGS="-I/usr/local/opt/openjdk/include"
 export NODE_OPTIONS="--max-old-space-size=4096"
 
-HISTFILE=$HOME/Dropbox/dotfiles/.zsh-history
+HISTFILE=$HOME/.zsh_history
 HISTSIZE=10000
 SAVEHIST=100000
 
@@ -65,7 +66,6 @@ alias peco='peco --layout=bottom-up'
 alias ps='procs'
 alias r='bundle exec rails'
 alias rm='rm -i'
-alias note='code ~/Dropbox/junk'
 alias e='open -a /Applications/Emacs.app'
 alias ec='/Applications/Emacs.app/Contents/MacOS/bin/emacsclient'
 
@@ -90,7 +90,7 @@ if type brew &>/dev/null; then
     compinit
 fi
 
-LOCAL_ZSH_DIR="${HOME}/Dropbox/.zsh"
+LOCAL_ZSH_DIR="${HOME}/.zsh"
 # .zshがディレクトリで、読み取り、実行、が可能なとき
 if [ -d $LOCAL_ZSH_DIR ] && [ -r $LOCAL_ZSH_DIR ] && [ -x $LOCAL_ZSH_DIR ]; then
     # zshディレクトリより下にある、.zshファイルの分、繰り返す
